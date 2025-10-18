@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!--Escreva um programa que pede o raio de um circulo, e 
+     em seguida exiba o perímetro e a área do circulo -->
+     <form action ="">
+        Digite o valor do Raio do Circulo: <br/>
+        <input type = "number" id="raio"/>
+        <br/><br/>
+        <button type="button" onclick="calcular()">Calcular Área</button>
+     <form>
+     <div id="resposta"></div>
+     
+     <script>                           //Quem dá a ação ao HTML é o JAVA SCRIPT
+        function calcular(){
+            //obter o valor do raio
+            var raioj=document.getElementById("raio").value;
+           // alert(raioj);
+           raioj = parseFloat(raioj);
+           //calcular a área do circulo e o perímetro
+           var pi = 3.14159;
+           var areac = pi * Math.pow(raioj,2);
+           var perimetro = 2 * pi * raioj;
+       
+        //Saída
+
+            document.getElementById("resposta").innerHTML =
+            "Área :" + areac.toFixed(2) + "<br/>" + "Perímetro :" + perimetro;
+        }
+     </script>
+        
+</body>
+</html>

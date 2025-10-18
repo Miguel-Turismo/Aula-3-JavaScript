@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Escreva um programa que calcule a área do círculo a partir do raio -->
+    <script>
+        //Entrada
+        let raio = parseFloat(prompt("Digite o valor do raio"));
+        //processamento
+        //let areac = 3.14 * (raio ** 2);
+        //let areac = 3.14 * (raio * raio);
+        let areac = Math.PI * Math.pow(raio,2);
+
+
+        //Saída
+        alert(areac);
+        document.writeln("<br> valor apularado" + areac);
+        document.writeln("<br> Arrendonda para cima" + Math.ceil(areac));
+        document.writeln("<br> Arrendonda para baixo" + Math.floor(areac));
+        document.writeln("<br> Fixa em casa decimal" + areac.toFixed(2));
+    </script>
+
+
+
+</body>
+</html>

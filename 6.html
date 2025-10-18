@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+<!-- comentário no html -->
+<!--     <script> /  comentário de 1 linha no script  /
+         <script>    /*   comentário com mais de uma linha no script   */  -->
+
+            <script>
+                //Entrada
+                let salarioBruto = parseFloat(prompt("Digite o valor do Salário Bruto"));
+                
+                //Processamento
+                let valeTransporte = salarioBruto * 0.06;
+                let inss = salarioBruto * 0.08;
+                let salarioLiquido = salarioBruto - valeTransporte - inss;
+
+                //saída
+                alert ("O vale transporte é " + valeTransporte);
+                document.writeln("O vale transporte é " + valeTransporte);
+
+                alert ("O INSS é " + inss);
+                document.writeln("O INSS é " + inss);             
+                
+                alert ("O salário líquido é " + salarioLiquido);
+                document.writeln("O salário líquido é " + salarioLiquido);
+
+
+
+
+
+            </script>
+
+
+
+
+
+</body>
+</html>
